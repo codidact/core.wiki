@@ -58,6 +58,9 @@ On element declarations whose attributes span over more than one line, align sub
 ### 1.7 Semantic elements
 Prefer semantic elements where possible: use `<main>` over `<div class="main">`, or `<footer>` over `<div class="footer">`.
 
+### 1.8 Line length
+Do not write lines longer than 150 characters. Do not rely on editor word-wrap to wrap lines for you.
+
 ## 2. Head
 ### 2.1 Encoding
 Use UTF8 encoding, without BOM. Ensure your editor is set to use UTF8 w/o BOM. Always declare the document encoding as the first element in the `<head>` section.
