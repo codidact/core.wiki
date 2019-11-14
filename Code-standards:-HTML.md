@@ -2,10 +2,10 @@ The following is our style guide for writing HTML. All HTML contributions MUST a
 
 ## 1. Document
 ### 1.1 HTML Version & Doctype
-Use HTML5. Always declare the correct doctype as the very first element in the document. Doctype declarations should be written in lowercase.
+Use HTML5. Always declare the correct doctype as the very first element in the document. Doctype declarations should be written in UPPERCASE.
 
 ```html
-<!doctype html>
+<!DOCTYPE html>
 ```
 
 ### 1.2 Language
