@@ -1,14 +1,14 @@
 Commit messages are the only opportunity to give people the context of what you are adding to our codebase. These are some guidelines to make sure everyone is using them the same way.
 
 ## Word limit
-Commit bodies are restricted to 100 words. It's much easier on terminal interfaces, and also encourages you to write more concise commit messages.
+Only commit titles are restricted to 50 words per line. It's much easier on terminal interfaces, and also encourages you to write more concise commit titles.
 
 ## Subject line format
 Your subject line should be a specific summary of the changes made. Be concise, and refrain from referring to things that are irrelevant to the commit. Give as much context as you can; additional context can go in the commit body.
 
 **Good:**
 ```
-Add user's fetch information in a global multidimensional array instead of a local one.
+Add the user's fetch information in a global multidimensional array instead of a local one.
 ```
 **Bad:**
 ```
@@ -17,7 +17,7 @@ Fixed scope bugs.
 
 ## Commit body format
 
-Be descriptive and reduce verbosity in bodies
+Be descriptive and reduce verbosity in bodies. Commit bodies can have any arbitrary number of lines.
 
 1. **Use standard markdown**, don't mix styles. Check a markdown cheatsheet before committing if you're not sure.
 2. **Include relevant information and context where you can**, to allow us to quickly see the purpose of the commit. Don't be too verbose - be specific and concise.
