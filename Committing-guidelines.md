@@ -14,9 +14,13 @@ Add the user's fetch information in a global multidimensional array instead of a
 Fixed scope bugs.
 ```
 
-## Commit description (or "_body_") format
+## Commit description format
 
-Be descriptive and reduce verbosity in bodies. Commit bodies can have any arbitrary number of lines.
+In most cases - except for the most trivial changes, a commit description (or "_body_") is necessary in order to include additional context (such as _how_ and _why_ a certain change - or set thereof - was implemented). Be descriptive and provide as much information as required, while also striving to minimize excessive verbosity.
+
+Commit descriptions can have any arbitrary number of lines, within reason - use your best judgement. Does your description refer only to things that are actually relevant to the changes being made?
+
+Also note that, unlike the commit summary, there is **no** restriction imposed on the commit description character length. Here as well, we expect contributors to use their best judgement, by using line breaks and blank lines where it makes sense.
 
 1. **Use standard markdown**, don't mix styles. Check a markdown cheatsheet before committing if you're not sure.
 2. **Include relevant information and context where you can**, to allow us to quickly see the purpose of the commit. Don't be too verbose - be specific and concise.
