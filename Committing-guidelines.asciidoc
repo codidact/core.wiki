@@ -1,7 +1,7 @@
 Commit messages are the only opportunity to give people the context of what you are adding to our codebase. These are some guidelines to make sure everyone is using them the same way.
 
 ## Word limit
-Only commit titles are restricted to 50 words per line. It's much easier on terminal interfaces, and also encourages you to write more concise commit titles.
+Only commit titles are restricted to 50 characters per line. It's much easier on terminal interfaces, and also encourages you to write more concise commit titles.
 
 ## Subject line format
 Your subject line should be a specific summary of the changes made. Be concise, and refrain from referring to things that are irrelevant to the commit. Give as much context as you can; additional context can go in the commit body.
