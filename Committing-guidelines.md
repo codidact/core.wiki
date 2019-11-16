@@ -1,4 +1,4 @@
-Commit messages are a gold opportunity to give people context on what you are adding to the codebase. These are some guidelines to make sure everyone is using them consistently.
+Commit messages are a golden opportunity to give people context on what you are adding to the codebase. These are some guidelines to make sure everyone is using them consistently.
 
 ## Subject line format
 Your subject line (the commit _title_) should be a concise **_summary_** of the changes being submitted. Be specific and precise, and avoid getting into minuteness - additional context, if needed, should be added in the detailed commit description, not here.
