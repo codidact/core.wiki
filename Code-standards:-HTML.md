@@ -1,3 +1,5 @@
+> The status of this document is currently **Release Candidate**.
+
 The following is our style guide for writing HTML. All HTML contributions MUST adhere to this document unless there's a good reason not to; such reasons MUST have a linter ignore applied to them, and SHOULD be documented using a comment above the relevant code.
 
 ## 1. Document
