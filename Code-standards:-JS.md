@@ -1,6 +1,6 @@
 > The status of this document is currently **Work In Progress**.
 
-The following is our style guide for writing HTML. All HTML contributions MUST adhere to this document unless there's a good reason not to; such reasons MUST have a linter ignore applied to them, and SHOULD be documented using a comment above the relevant code.
+The following is our style guide for writing JavaScript. All JS contributions MUST adhere to this document unless there's a good reason not to; such reasons MUST have a linter ignore applied to them, and SHOULD be documented using a comment above the relevant code.
 
 This guide uses [RFC 2119](http://tools.ietf.org/html/rfc2119) terminology.
 
@@ -8,7 +8,7 @@ This guide uses [RFC 2119](http://tools.ietf.org/html/rfc2119) terminology.
 Use UTF8 encoding, without BOM. Ensure your editor is set to use UTF8 w/o BOM.
 
 ### 2. Language Version
-Use features of ES6 or above where they are available. Prefer modern constructs over equivalents from previous language versions. Particularly:
+Use features of ES6 or above where they are available. Prefer modern constructs over equivalents from previous language versions. Code will be transpiled to ES5 for builds, so we can use modern features without worrying about browser compatibility. Particularly:
 
  * Use `const`, not `var`. Use `let` if your variable will be re-assigned.
  * Use arrow functions, `() => {}`, where possible. Only use `function` if a `this` context is necessary.
@@ -27,6 +27,7 @@ Name files in `snake_case`, using a `.js` extension: `mod_dashboard.js`.
  * Use a space either side of an operator, including assignments and declarations: `1 + 1`, `const foo = 'bar';`, `() => {}`.
  * Use a space between parameters in function declarations and calls: `(foo, bar) => { }`, `sendFormData(form, 'POST')`.
  * Use a space between key and value when declaring object literals, and between each pair: `const data = {a: 1, b: 2};`
+ * Do not write more than one statement per line.
 
 ### 6. Required optional elements
  * Semicolons must not be omitted at the end of lines.
@@ -36,7 +37,7 @@ Name files in `snake_case`, using a `.js` extension: `mod_dashboard.js`.
 Do not write lines longer than 120 characters. Lines that would be longer than 120 characters must be hard-wrapped onto the next line, and every continuation line must be indented _at least_ one more level than the first line. Wrapped lines may be indented further to align certain elements with one another.
 
 ```js
-codidact.createDangerConfirmationAudit(document.querySelectorAll('.modal__danger > .modal--body'),
+codidact.createDangerConfirmationAudit(document.querySelectorAll('.modal.is-danger > .modal--body'),
                                        'POST', 'https://codidact.org/audits/danger-confirmation');
 ```
 
