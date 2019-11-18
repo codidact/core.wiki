@@ -1,4 +1,4 @@
-> This standard definition is currently **work in progress**.
+> The status of this document is currently **Work In Progress**.
 
 # Naming standards
 
