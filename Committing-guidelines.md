@@ -27,3 +27,11 @@ Also note that, unlike the commit summary, there is **no** restriction imposed o
 3. **Write in the infinitive, not in the past** - i.e. write "Add user details to global scope and fetch on load" rather than "Added user details to global scope and fetched on load"
 
 If your change is small enough to not have a commit body, i.e. your subject line can describe your changes, then it's okay to commit without one. If you're making significant changes that require more explanation then you must include the commit body.
+
+## Single-purpose commits
+Each commit you make should do _one_ thing. Try to make sure all changes in the commit are all for the same purpose - one refactoring, or one feature, etc. If you have more changes to make, split them up into multiple commits.
+
+## Testing your commits
+**Commits on development branches** _need not_ pass tests every time. Particularly if you're writing your tests first and then developing features, it can be helpful to create a commit where tests don't pass.
+
+**Merges and commits to master** _must_ pass the tests every time. The master branch is considered the stable channel - anything on there should be suitable for a production deployment. Commits should generally not be made directly to master - only organisation and repository administrators have the ability to, and should avoid doing so if at all possible.
