@@ -34,7 +34,7 @@ Name files in `snake_case`, using a `.js` extension: `mod_dashboard.js`.
  * Braces must not be omitted for single-line statements following a control flow expression (e.g. `if`/`else`, `for`, `while`).
 
 ### 7. Quotes
-Always prefer double quotes. Escape double quotes within strings with the escape character (`\`) when necessary. Example:
+Always prefer double quotes. Escape nested quotes within strings using the escape character (`\`) when necessary. Example:
 
     let groupLinks = document.querySelectorAll("[data-type=\"type_group\"] > a");
 
