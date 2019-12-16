@@ -24,9 +24,11 @@ Name files in `snake_case`, using a `.js` extension: `mod_dashboard.js`.
 
 ### 5. Spacing
  * Indent code by four spaces. Do not use tab stops.
- * Use a space either side of an operator, including assignments and declarations: `1 + 1`, `const foo = 'bar';`, `() => {}`.
+ * Always use a space on both sides of an operator, including in assignments and declarations: `1 + 1`, `const foo = 'bar';`, `() => {}`.
  * Use a space between parameters in function declarations and calls: `(foo, bar) => { }`, `sendFormData(form, 'POST')`.
  * Use a space between key and value when declaring object literals, and between each pair: `const data = {a: 1, b: 2};`
+ * Use a space between control flow keywords and the opening parenthesis; as well as between the closing parenthesis and the opening brace: `if (x === 1) {`.
+ * Do not use a space between function definitions or function calls and the opening parenthesis: `function getUsersByGroup(groupId)`; `let users = getUsersByGroup(1)`.
  * Do not write more than one statement per line.
 
 ### 6. Required optional elements
