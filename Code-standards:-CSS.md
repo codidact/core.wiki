@@ -21,7 +21,7 @@ See [landing-page/primary.css *@5ce0ff8c*](https://github.com/codidact/landing-p
 
 ### 4. Spacing
  * Indent code by four spaces. Do not use tab stops.
- * Rules must be separated by a blank line.
+ * Rules must be separated by a blank line between them.
  * Do not write more than one statement per line.
 
 ### 5. Shorthand properties
