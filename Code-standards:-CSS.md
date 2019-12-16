@@ -1,4 +1,4 @@
-> The status of this document is currently **Draft**. *Merging with [[Code standards: CSS naming]] is encouraged.*
+> The status of this document is currently **Draft | Work In Progress**. *Merging with [[Code standards: CSS naming]] is encouraged.*
 
 The following is our set of style guidelines for writing CSS.
 
