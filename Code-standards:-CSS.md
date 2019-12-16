@@ -1,4 +1,4 @@
-> The status of this document is currently **Draft | Work In Progress**. *Merging with [[Code standards: CSS naming]] is encouraged.*
+> The status of this document is currently **Draft | Work In Progress**.
 
 The following is our set of style guidelines for writing CSS.
 
@@ -6,7 +6,7 @@ The following is our set of style guidelines for writing CSS.
 TODO: Describe use of SCSS
 
 ### 2. Naming
-TODO; see note at the top
+TODO: either merge with [[Code standards: CSS naming]] or link to that page here.
 
 ### 3. Order of selectors
 Universal [selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors) must appear first, followed by type (tag) selectors. An extra blank line should separate these from class, attribute and ID selectors.
