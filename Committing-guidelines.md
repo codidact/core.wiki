@@ -22,9 +22,11 @@ Commit descriptions can have any arbitrary number of lines, within reason - use 
 
 Also note that, unlike the commit summary, there is **no** restriction imposed on the commit description character length. Here as well, we expect contributors to use their best judgement, by using line breaks and blank lines where it makes sense.
 
-1. **Use standard markdown**, don't mix styles. Check a markdown cheatsheet before committing if you're not sure.
-2. **Include relevant information and context where you can**, to allow us to quickly see the purpose of the commit. Don't be too verbose - be specific and concise.
-3. **Write in the infinitive, not in the past** - i.e. write "Add user details to global scope and fetch on load" rather than "Added user details to global scope and fetched on load"
+1. **Include relevant information and context where you can**, to allow us to quickly see the purpose of the commit. Don't be too verbose - be specific and concise.
+2. **Write in the infinitive, not in the past** - i.e. write "Add user details to global scope and fetch on load" rather than "Added user details to global scope and fetched on load"
+3. Use of standard markdown is allowed, but we **prefer plain text**. Use single quotes to refer to specific filenames or code snippets within the commit message (i.e. `404 error page: Fix conflicting 'margin' CSS property for 'body'`). If using markdown, refer to a syntax cheatsheet if necessary.
+4. Use short commit hashes whenever you need to refer to previous commits from your commit message. The short hash should preferably have a length of 8; a length of 7 is also acceptable. Example: `Complements 17236a81 by adding line break`.  
+Note that the GitHub interface will always render commit hashes abbreviated to 7 chars.
 
 If your change is small enough to not have a commit body, i.e. your subject line can describe your changes, then it's okay to commit without one. If you're making significant changes that require more explanation then you must include the commit body.
 
