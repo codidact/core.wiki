@@ -30,8 +30,8 @@ Name files in `snake_case`, using a `.js` extension: `mod_dashboard.js`.
  * Do not write more than one statement per line.
 
 ### 6. Required optional elements
- * Semicolons must not be omitted at the end of lines.
- * Braces must not be omitted around block structures (including `if`/`else` blocks).
+ * Semicolons must not be omitted at the end of statements.
+ * Braces must not be omitted for single-line statements following a control flow expression (e.g. `if`/`else`, `for`, `while`).
 
 ### 7. Line length
 Do not write lines longer than 120 characters. Lines that would be longer than 120 characters must be hard-wrapped onto the next line, and every continuation line must be indented _at least_ one more level than the first line. Wrapped lines may be indented further to align certain elements with one another.
