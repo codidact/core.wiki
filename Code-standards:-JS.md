@@ -33,7 +33,14 @@ Name files in `snake_case`, using a `.js` extension: `mod_dashboard.js`.
  * Semicolons must not be omitted at the end of statements.
  * Braces must not be omitted for single-line statements following a control flow expression (e.g. `if`/`else`, `for`, `while`).
 
-### 7. Line length
+### 7. Quotes
+Always prefer double quotes. Escape double quotes within strings with the escape character (`\`) when necessary. Example:
+
+    let groupLinks = document.querySelectorAll("[data-type=\"type_group\"] > a");
+
+Use of [template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) is allowed where it makes sense.
+
+### 8. Line length
 Do not write lines longer than 120 characters. Lines that would be longer than 120 characters must be hard-wrapped onto the next line, and every continuation line must be indented _at least_ one more level than the first line. Wrapped lines may be indented further to align certain elements with one another.
 
 ```js
@@ -41,7 +48,7 @@ codidact.createDangerConfirmationAudit(document.querySelectorAll('.modal.is-dang
                                        'POST', 'https://codidact.org/audits/danger-confirmation');
 ```
 
-### 8. Bracing
+### 9. Bracing
 Follow the K&R style of bracing:
 
  * No line break before opening brace
