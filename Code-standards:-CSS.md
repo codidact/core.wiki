@@ -32,7 +32,7 @@ Prefer:
     font-size: 2em;
     font-family: "Verdana", "Arial", sans-serif;
 
-over `font: bold 2em "Verdana, "Arial", sans-serif;`.
+over `font: bold 2em "Verdana", "Arial", sans-serif;`.
 
 ### 6. Quotes
 Always prefer double quotes.
