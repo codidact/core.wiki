@@ -17,7 +17,7 @@ Within stylesheets, the order of selectors should be consistent (i.e. in the glo
 
 Pseudo-classes and pseudo-element selectors should appear *after* the main selector, if it exists.
 
-See [landing-page/primary.css *@5ce0ff8c*](https://github.com/codidact/landing-page/blob/5ce0ff8c/dist/assets/css/primary.css) for an example of all of the above.
+See [landing-page/primary.css *@1ca2f671*](https://github.com/codidact/landing-page/blob/1ca2f671/dist/assets/css/primary.css) for an example of all of the above.
 
 ### 4. Spacing
  * Indent code by four spaces. Do not use tab stops.
