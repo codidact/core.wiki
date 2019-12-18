@@ -5,8 +5,8 @@ The following is our set of style guidelines for writing CSS.
 ### 1. Preprocessor
 We use SCSS to compile CSS. The files should be structured like this:
 
-- **Primary files** are standalone and have a filename consisting of one or multiple words (separated by dashs) followed by the extension ".scss". For example `codidact.scss`
-- **Secondary files** are included into primary files and cannot exist on their own. Their filename starts with a dash, is then followed by one or more words (separated by dashs) describing its contents and then the extension ".scss". For example `_question_list.scss`
+- **Primary files** are standalone and have a filename consisting of one or multiple words (separated by underscores) followed by the extension ".scss". For example `codidact.scss`
+- **Secondary files** are included into primary files and cannot exist on their own. Their filename starts with an underscore, is then followed by one or more words (separated by underscores) describing its contents and then the extension ".scss". For example `_question_list.scss`
 
 Primary files must not be included into other primary or secondary files.
 
