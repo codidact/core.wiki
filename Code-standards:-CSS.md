@@ -3,10 +3,21 @@
 The following is our set of style guidelines for writing CSS.
 
 ### 1. Preprocessor
-TODO: Describe use of SCSS
+We use SCSS to compile CSS. The files should be structured like this:
+
+- **Primary files** are standalone and have a filename consisting of one or multiple words (separated by dashs) followed by the extension ".scss". For example `codidact.scss`
+- **Secondary files** are included into primary files and cannot exist on their own. Their filename starts with a dash, is then followed by one or more words (separated by dashs) describing its contents and then the extension ".scss". For example `_question_list.scss`
+
+Primary files must not be included into other primary or secondary files.
+
+Variables are SCSS variables (evaluated at compile time), unless they are community-specific (such as: primary color). These are CSS variables (`--name`, `var(--name)`) and evaluated at run time.
+
+CSS must be minified after compilation. 
 
 ### 2. Naming
-TODO: either merge with [[Code standards: CSS naming]] or link to that page here.
+To see how to name CSS selectors, see this document, that shall be part of this standard:
+
+[[Code standards: CSS naming]]
 
 ### 3. Order of selectors
 Universal [selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors) must appear first, followed by type (tag) selectors. An extra blank line should separate these from class, attribute and ID selectors.
@@ -24,6 +35,25 @@ See [*landing-page/primary.css @1ca2f671*](https://github.com/codidact/landing-p
  * Rules must be separated by a blank line between them.
  * Do not write more than one statement per line.
 
+#### 4a. Writing selectors
+
+One selector is written on one line. If multiple selectors apply to one rule, each of them has one line. Each line ends with a comma, except for the last one. The last line contains the opening bracket (`{`) for the CSS rule. All properties are written on their own line and end with a semicolon. The closing bracket has its own line.
+
+```css
+.red
+.has-color-red,
+.has-color-really-red,
+.this-color-is-really-red {
+    color: green;
+}
+```
+
+Exceptions that may be applied: If the selector is very short (one class, id or tag only) and there is only one CSS property, everything can be written on one line, with the brackets being surrounded by one space:
+
+```css
+.green { color: blue; }
+```
+
 ### 5. Shorthand properties
 Do not use shorthand properties.  
 Prefer:
@@ -33,6 +63,8 @@ Prefer:
     font-family: "Verdana", "Arial", sans-serif;
 
 over `font: bold 2em "Verdana", "Arial", sans-serif;`.
+
+*Question: Should exceptions apply to border and box-shadow? So `border: 2px solid red;` would be allowed? I think due to the frequency of their use it might be preferably*
 
 ### 6. Quotes
 Always prefer double quotes.
