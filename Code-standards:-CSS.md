@@ -40,7 +40,7 @@ See [*landing-page/primary.css @1ca2f671*](https://github.com/codidact/landing-p
 One selector is written on one line. If multiple selectors apply to one rule, each of them has one line. Each line ends with a comma, except for the last one. The last line contains the opening bracket (`{`) for the CSS rule. All properties are written on their own line and end with a semicolon. The closing bracket has its own line.
 
 ```css
-.red
+.red, 
 .has-color-red,
 .has-color-really-red,
 .this-color-is-really-red {
