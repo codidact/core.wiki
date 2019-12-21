@@ -28,6 +28,8 @@ Within stylesheets, the order of selectors should be consistent (i.e. in the glo
 
 Pseudo-classes and pseudo-element selectors should appear *after* the main selector, if it exists.
 
+`@media` and other nested [*at-rules*](https://developer.mozilla.org/en-US/docs/Web/CSS/At-rule) should be added to the end of the document, preceded by an extra blank line.
+
 See [*landing-page/primary.css @1ca2f671*](https://github.com/codidact/landing-page/blob/1ca2f671/dist/assets/css/primary.css) for an example of all of the above.
 
 ### 4. Spacing
@@ -36,6 +38,8 @@ See [*landing-page/primary.css @1ca2f671*](https://github.com/codidact/landing-p
  * Do not write more than one statement per line.
 
 ### 5. Line breaks
+Rules should be separated by a blank line, except for the two special cases provided in item [**#3**](#Order-of-selectors) - namely, an extra space is expected between universal selectors and other selectors, as well as before nested _at-rules_. As such, these rule groups should be separated by *two* spaces.
+
 All properties are written on their own line and end with a semicolon. The closing bracket must appear in its own line.
 
 When multiple selectors are part of the same rule, each selector must appear in a separate line, and must be followed by a comma, except for the last selector which shall contain the opening bracket (`{`) for the CSS rule as usual.
@@ -53,6 +57,8 @@ An exception is applied: For the combination of a single CSS selector and a sing
 ```css
 #load-overlay { display: none; }
 ```
+
+Comments must be preceded by a newline, but need not be followed by one.
 
 ### 6. Shorthand properties
 Do not use shorthand properties.  
