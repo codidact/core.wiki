@@ -18,28 +18,42 @@ Always declare the correct ISO 639-1 language (and reading direction, if applica
 ```
 
 ### 1.3 Casing
-Write all tags and attributes in lowercase. Write attribute values in lowercase where possible. Use double quotes around attribute values, except where the value contains a double quote.
+Write all tags and attributes in lowercase. Write attribute values in lowercase where possible.
+
+### 1.4 Quotes
+Use double quotes around attribute values in all cases, and use the HTML entity for quotes (`&quot;`) when the attribute value itself contains a double quote.
 
 ```html
 <link type="text/css" rel="stylesheet" href="https://codidact.org/assets/product.css" />
 ```
 
-### 1.4 Void elements
-Always close all void elements. Do not rely on browser HTML parsers or self-closing elements to close elements for you.
+### 1.5 Void elements
+Always close all void elements. While this is not required by HTML5, it is *allowed*, and helps avoid confusion from programmers who are less used to the rule. Additionally, it might be benefitial to anyone using an XML parser on our page contents (not that we *recommend* it).  
+A single exception to this rule applies: the line-break element `<br>` *can* ommit the trailing slash.
+
+A space MUST appear between the last character in the HTML tag and the trailing slash.
 
 ```html
-<br/> <!-- OR (both are acceptable) --> <br />
+<!-- both are acceptable: -->
+<br>
+<br />
+
+<!-- this is forbidden: -->
+<br/>
+
+<img src="..." alt="..." />
+
 <p>This is a paragraph.</p>
 ```
 
-### 1.5 External resources
+### 1.6 External resources
 When referencing external resources (including those local to the domain), do not omit the protocol. Always use HTTPS access to resources if possible.
 
 ```html
 <script type="application/javascript" src="https://codidact.org/assets/product.js"></script>
 ```
 
-### 1.6 Indentation
+### 1.7 Indentation
 Use four spaces per level of indentation. Do not use tab stops.
 
 ```html
@@ -57,10 +71,10 @@ On element declarations whose attributes span over more than one line, align sub
 </div>
 ```
 
-### 1.7 Semantic elements
+### 1.8 Semantic elements
 Prefer semantic elements where possible: use `<main>` over `<div class="main">`, or `<footer>` over `<div class="footer">`.
 
-### 1.8 Line length
+### 1.9 Line length
 Do not write lines longer than 150 characters. Do not rely on editor word-wrap to wrap lines for you.
 
 ## 2. Head
