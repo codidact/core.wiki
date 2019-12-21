@@ -35,7 +35,7 @@ See [*landing-page/primary.css @1ca2f671*](https://github.com/codidact/landing-p
  * Rules must be separated by a blank line between them.
  * Do not write more than one statement per line.
 
-#### 5. Line breaks
+### 5. Line breaks
 All properties are written on their own line and end with a semicolon. The closing bracket must appear in its own line.
 
 When multiple selectors are part of the same rule, each selector must appear in a separate line, and must be followed by a comma, except for the last selector which shall contain the opening bracket (`{`) for the CSS rule as usual.
