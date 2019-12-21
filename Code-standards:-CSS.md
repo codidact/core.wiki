@@ -1,4 +1,4 @@
-> The status of this document is currently **Work In Progress**.
+> The status of this document is currently **Release Candidate**.
 
 The following is our set of style guidelines for writing CSS.
 
@@ -65,9 +65,6 @@ font-family: "Verdana", "Arial", sans-serif;
 ```
 
 over `font: bold 2em "Verdana", "Arial", sans-serif;`.
-
-*Question: Should exceptions apply to border and box-shadow? So `border: 2px solid red;` would be allowed? I think due to the frequency of their use it might be preferably*  
-A: *AFAIK, box-shadow is one property in itself, not a shorthand for a set of other properties. As for border-\* vs simply border, I don't favor this special case, for consistence and possibly for the general benefits of sticking to separate properties.*
 
 ### 7. Quotes
 Always prefer double quotes.
