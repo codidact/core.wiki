@@ -48,7 +48,7 @@ When multiple selectors are part of the same rule, each selector must appear in 
 }
 ```
 
-An exception is applied: For the combination of a single CSS selector and a single property, the entire rule must be written in one line, with spaces surrounding the property within braces:
+An exception is applied: For the combination of a single CSS selector and a single property, the entire rule *can* (but does not *must*) be written in one line, with spaces surrounding the property within braces:
 
 ```css
 #load-overlay { display: none; }
