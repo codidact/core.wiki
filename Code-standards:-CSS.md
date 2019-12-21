@@ -80,13 +80,13 @@ font-family: "Open Sans", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
 The preferred syntax for specifying colors is hexadecimal, lowercase, shortened (when possible). `rgba()` syntax is allowed where transparency is a requirement.
 
 ```css
-/* these are OK */
 .demo {
+    /* these are OK */
     color: #f00;
     background-color: #2d3436;
     box-shadow: 0 14px 14px rgba(0, 0, 0, 0.16);
 
-/* these are non conforming */
+    /* these are non conforming */
     color: #ff0000;
     color: red;
     background-color: rgb(45, 52, 54);
