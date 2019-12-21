@@ -37,9 +37,11 @@ A space MUST appear between the last character in the HTML tag and the trailing 
 <!-- both are acceptable: -->
 <br>
 <br />
+<!--  -->
 
 <!-- this is forbidden: -->
 <br/>
+<!--  -->
 
 <img src="..." alt="..." />
 
@@ -48,6 +50,8 @@ A space MUST appear between the last character in the HTML tag and the trailing 
 
 ### 1.6 External resources
 When referencing external resources (including those local to the domain), do not omit the protocol. Always use HTTPS access to resources if possible.
+
+Prefer linking to canonical resource URIs, i.e. those that do not redirect when requested. Check with a command-line tool or a service such as [apitester.com](https://apitester.com/) to be sure.
 
 ```html
 <script type="application/javascript" src="https://codidact.org/assets/product.js"></script>
@@ -75,7 +79,7 @@ On element declarations whose attributes span over more than one line, align sub
 Prefer semantic elements where possible: use `<main>` over `<div class="main">`, or `<footer>` over `<div class="footer">`.
 
 ### 1.9 Line length
-Do not write lines longer than 150 characters. Do not rely on editor word-wrap to wrap lines for you.
+Do not write lines longer than 140 characters. Do not rely on editor word-wrap to wrap lines for you.
 
 ## 2. Head
 ### 2.1 Encoding
@@ -129,7 +133,9 @@ When adding an ID or class to reference an element from JavaScript, prefix the v
 
 ### 3.2 `<a>`
  * If using `target="_blank"` to open links in a new tab, also include `rel="noopener noreferrer"`.
- * Prefer `href="#"` over `href="javascript:void(0)"` for JS-enabled links; use `event.preventDefault()` in JavaScript.
+ * If a JS-enabled link is necessary (it normally shouldn't - see note below), prefer `href="#"` over `href="javascript:void(0)"` (and its equivalent `href="javascript:;"`). Please do combine this with `event.preventDefault()` in order to prevent unwanted scrolling and adding of pointless entries to the user's browsing history.
+
+    **Note:** Since the above direct still requires JavaScript to be enabled, the ***recommended*** first-line approach is to either use an actual page that performs the same expected action as a link target, or use a `<button>` element styled as a link instead. The JS-enabled link (`<a>`) strategy should be reserved for the rare cases, if any, where these are not possible - and ideally, they should be added to the page using JavaScript itself.<sup>[\[1\]](https://stackoverflow.com/a/134957/3258851) [\[2\]](https://stackoverflow.com/a/20215524/3258851)</sup>
 
 ### 3.3 `<img>`
  * Use a compressed image format or small file size where possible.
