@@ -71,6 +71,7 @@ Always prefer double quotes.
 
 Always enclose non-generic typeface identifiers in quotes. Generic font-family identifiers must *not* be enclosed in quotes, according to the [relevant W3C rule](https://www.w3.org/TR/2018/REC-css-fonts-3-20180920/#generic-family-value).  
 Example:
+
 ```css
 font-family: "Open Sans", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
 ```
