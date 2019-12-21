@@ -123,6 +123,25 @@ Reference non-CSS assets first, such as a favicon or `rel="canonical"` link. Ref
 <script type="application/javascript" src="https://codidact.org/assets/product.js"></script>
 ```
 
+### 2.6 Fonts
+Non-standard fonts should be added via CSS and should be hosted locally - i.e. no third-party requests for fonts. This is due to privacy considerations.  
+Example (in [[CSS|Code standards: CSS]]):
+
+```css
+@font-face {
+    font-family: "Source Code Pro";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: local("Source Code Pro Regular"), local("SourceCodePro-Regular"), url("/assets/fonts/HI_SiYsKILxRpg3hIP6sJ7fM7PqlPevW.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.code-block {
+    font-family: "Source Code Pro", "Consolas", "Lucida Console", monospace, sans-serif;
+}
+```
+
 ## 3. Body
 ### 3.1 JavaScript references
 When adding an ID or class to reference an element from JavaScript, prefix the value with `js-`.
