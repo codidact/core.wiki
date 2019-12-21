@@ -20,7 +20,7 @@ Write code in ES6 modules. Group related functionality (such as code relating to
 ### 4. Naming
 Name all variables and methods using `lowerCamelCase`. `SHOUTY_CASE` may be used for constants (true constants only, not just all `const` variables).
 
-Name files in `snake_case`, using a `.js` extension: `mod_dashboard.js`.
+Name files in `lisp-case`, using a `.js` extension: `mod-dashboard.js`.
 
 ### 5. Spacing
  * Indent code by four spaces. Do not use tab stops.
