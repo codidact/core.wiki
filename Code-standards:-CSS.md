@@ -82,7 +82,11 @@ Example:
 font-family: "Open Sans", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
 ```
 
-### 8. Color codes
+### 8. Line length
+Please limit line length to 120 characters or less.  
+Note: this rule is not enforced for arguments to `url()` and other possible corner cases where developers have no control over the length of arguments.
+
+### 9. Color codes
 The preferred syntax for specifying colors is hexadecimal, lowercase, shortened (when possible). `rgba()` syntax is allowed where transparency is a requirement.
 
 ```css
