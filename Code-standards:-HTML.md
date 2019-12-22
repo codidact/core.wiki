@@ -28,7 +28,7 @@ Use double quotes around attribute values in all cases, and use the HTML entity 
 ```
 
 ### 1.5 Void elements
-Always close all void elements. While this is not required by HTML5, it is *allowed*, and helps avoid confusion from programmers who are less used to the rule. Additionally, it might be benefitial to anyone using an XML parser on our page contents (not that we *recommend* it).  
+Always close all void elements. While this is not required by HTML5, it is *allowed*, and helps avoid confusion from programmers who are less used to the rule. Additionally, it might be beneficial to anyone using an XML parser on our page contents (not that we *recommend* it).  
 A single exception to this rule applies: the line-break element `<br>` MAY ommit the trailing slash.
 
 A space MUST appear between the last character in the HTML tag and the trailing slash.
