@@ -124,7 +124,7 @@ Reference non-CSS assets first, such as a favicon or `rel="canonical"` link. Ref
 <script type="application/javascript" src="https://codidact.org/assets/product.js"></script>
 ```
 
-Scripts SHOULD be loaded asynchronous or deferred whenever possible.
+Scripts SHOULD be loaded asynchronously or deferred whenever possible.
 
 ```html
 <!-- from: <https://stackoverflow.com/a/24070373> -->
