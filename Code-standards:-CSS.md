@@ -1,4 +1,4 @@
-> The status of this document is currently **Release Candidate**.
+> The status of this document is currently [**Request for Comments**](https://forum.codidact.org/t/psa-please-review-our-coding-standards-before-we-can-start-coding/508).
 
 The following is our set of style guidelines for writing CSS.
 
