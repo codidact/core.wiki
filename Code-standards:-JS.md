@@ -36,9 +36,12 @@ Name files in `lisp-case`, using a `.js` extension: `mod-dashboard.js`.
  * Braces must not be omitted for single-line statements following a control flow expression (e.g. `if`/`else`, `for`, `while`).
 
 ### 7. Quotes
-Always prefer double quotes. Escape nested quotes within strings using the escape character (`\`) when necessary. Example:
+Prefer double quotes. If a quoted string contains a literal double quote character, use single quotes instead:
 
-    let groupLinks = document.querySelectorAll("[data-type=\"type_group\"] > a");
+```js
+const mergeTargetModal = document.querySelector("#js-merge-target-select");
+const groupLinks = document.querySelectorAll('[data-type="type_group"] > a');
+```
 
 Use of [template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) is allowed where it makes sense.
 
