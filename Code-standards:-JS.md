@@ -34,6 +34,7 @@ Name files in `lisp-case`, using a `.js` extension: `mod-dashboard.js`.
 ### 6. Required optional elements
  * Semicolons must not be omitted at the end of statements.
  * Braces must not be omitted for single-line statements following a control flow expression (e.g. `if`/`else`, `for`, `while`).
+ * Equality checks must use strict equality checking (`===`). The only exception is when checking for null/undefined values, which may be written as `if (value == null)`.
 
 ### 7. Quotes
 Prefer double quotes. If a quoted string contains a literal double quote character, use single quotes instead:
