@@ -11,7 +11,7 @@ Use HTML5. Always declare the correct doctype as the very first element in the d
 ```
 
 ### 1.2 Language
-Always declare the correct ISO 639-1 language (and reading direction, if applicable) for the document. Standardise on `en-US` for documents in English.
+Always declare the correct ISO 639-1 language (and reading direction, if applicable) for the document. Standardize on `en-US` for documents in English.
 
 ```html
 <html lang="en-US"> ... </html>
@@ -28,10 +28,10 @@ Use double quotes around attribute values in all cases, and use the HTML entity 
 ```
 
 ### 1.5 Void elements
-Always close all void elements. While this is not required by HTML5, it is *allowed*, and helps avoid confusion from programmers who are less used to the rule. Additionally, it might be beneficial to anyone using an XML parser on our page contents (not that we *recommend* it).  
+Always close all void elements. While this is not required by HTML5, it is *allowed* and helps avoid confusion from programmers who are less used to the rule. Additionally, it might be beneficial to anyone using an XML parser on our page contents (not that we *recommend* it).  
 A single exception to this rule applies: the line-break element `<br>` MAY ommit the trailing slash.
 
-A space MUST appear between the last character in the HTML tag and the trailing slash.
+Space MUST appear between the last character in the HTML tag and the trailing slash.
 
 ```html
 <!-- both are acceptable: -->
@@ -51,7 +51,7 @@ A space MUST appear between the last character in the HTML tag and the trailing 
 ### 1.6 External resources
 When referencing external resources (including those local to the domain), do not omit the protocol. Always use HTTPS access to resources if possible.
 
-Prefer retrieving resource by canonical URIs when possible, i.e. those that do not redirect upon request. Check with a command-line tool or a service such as [apitester.com](https://apitester.com/) to be sure.
+Prefer retrieving resources by canonical URIs when possible, i.e. those that do not redirect upon request. Check with a command-line tool or a service such as [apitester.com](https://apitester.com/) to be sure.
 
 ```html
 <script type="application/javascript" src="https://codidact.org/assets/product.js"></script>
@@ -108,14 +108,14 @@ Ensure all pages have a title.
 ```
 
 ### 2.4 Description
-Ensure all pages have a declared meta description, unless the page is not intended for public consumption.
+Ensure all pages have a declared meta description unless the page is not intended for public consumption.
 
 ```html
 <meta name="description" content="Questions on Codidact, a Q&A-style knowledge-sharing community." />
 ```
 
 ### 2.5 Links and scripts
-Reference non-CSS assets first, such as a favicon or `rel="canonical"` link. Reference CSS assets afterwards. Reference scripts last. Correctly declare the content-type on every asset. Generally, reference external (off-domain) assets before on-domain assets.
+Reference non-CSS assets first, such as a favicon or `rel="canonical"` link. Reference CSS assets afterward. Reference scripts last. Correctly declare the content-type on every asset. Generally, reference external (off-domain) assets before on-domain assets.
 
 ```html
 <link rel="canonical" href="https://codidact.org/questions/8812372/why-is-my-query-not-working" />
@@ -166,7 +166,7 @@ When adding an ID or class to reference an element from JavaScript, prefix the v
  * If using `target="_blank"` to open links in a new tab, also include `rel="noopener noreferrer"`.
  * If a JS-enabled link is necessary (it normally shouldn't - see note below), prefer `href="#"` over `href="javascript:void(0)"` (and its equivalent `href="javascript:;"`). Please do combine this with `event.preventDefault()` in order to prevent unwanted scrolling and adding of pointless entries to the user's browsing history.
 
-    **Note:** Since the above directive still requires JavaScript to be enabled, the RECOMMENDED first-line approach is to either link to an actual page/resource that performs the same expected action, or use a `<button>` element styled as a link instead. The JS-enabled link (`<a>`) strategy MUST be reserved for the rare cases, if any, where these are not possible - and ideally, they SHOULD be added ("injected") to the page using JavaScript.<sup>[\[1\]](https://stackoverflow.com/a/134957/3258851) [\[2\]](https://stackoverflow.com/a/20215524/3258851)</sup>
+    **Note:** Since the above directive still requires JavaScript to be enabled, the RECOMMENDED first-line approach is to either link to an actual page/resource that performs the same expected action or use a `<button>` element styled as a link instead. The JS-enabled link (`<a>`) strategy MUST be reserved for the rare cases, if any, where these are not possible - and ideally, they SHOULD be added ("injected") to the page using JavaScript.<sup>[\[1\]](https://stackoverflow.com/a/134957/3258851) [\[2\]](https://stackoverflow.com/a/20215524/3258851)</sup>
 
 ### 3.3 `<img>`
  * Use a compressed image format or small file size where possible.
@@ -187,4 +187,4 @@ When adding an ID or class to reference an element from JavaScript, prefix the v
 Ensure all pages are navigable using the keyboard only, and all interactive elements and inputs are reachable.
 
 ### 3.7 Progressive enhancement
-Make sure major features (i.e. navigation, search, etc.) are usable without JavaScript enabled. Some feature degradation is acceptable, but should be kept to a minimum. Ensure a correct `<noscript>` message is shown to explain why features are unavailable.
+Make sure major features (i.e. navigation, search, etc.) are usable without JavaScript enabled. Some feature degradation is acceptable but should be kept to a minimum. Ensure a correct `<noscript>` message is shown to explain why features are unavailable.
