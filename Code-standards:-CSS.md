@@ -7,12 +7,12 @@ We use SCSS to compile CSS. The source files should be structured like this:
 
 - **Primary files** are standalone and have a filename consisting of one (generally preferable) or multiple words (if appropriate - separated by hyphens), ending with the ".scss" file extension.  
 Examples: `codidact.scss`, `material-design-lite-grid.scss`.
-- **Secondary files** are included into primary files and cannot exist on their own. Their filename starts with an underscore, and then follow the same rules as primary files: one or more words (separated by hyphens), ending with the extension ".scss".  
+- **Secondary files** are included in primary files and cannot exist on their own. Their filename starts with an underscore, and then follow the same rules as primary files: one or more words (separated by hyphens), ending with the extension ".scss".  
 Examples: `_question-list.scss`, `_icon-toggle.scss`.
 
-Primary files must not be included into other primary or secondary files.
+Primary files must not be included in other primary or secondary files.
 
-Variables are SCSS variables (evaluated at compile time), unless they are community-specific (such as: primary color). These are CSS variables (`--name`, `var(--name)`) and evaluated at run time.
+Variables are SCSS variables (evaluated at compile time) unless they are community-specific (such as primary color). These are CSS variables (`--name`, `var(--name)`) and evaluated at run time.
 
 CSS must be minified after compilation. (TODO: *node-sass has the `--output-style compressed` option, right?)
 
@@ -26,7 +26,7 @@ Selectors (and rules in general) should preferably be added to the CSS styleshee
 
 Within stylesheets, the order of selectors should be consistent (i.e. in the global scope as well as within `@media` selectors).
 
-Pseudo-classes and pseudo-element selectors should appear *after* the main selector, if it exists.
+Pseudo-classes and pseudo-element selectors should appear *after* the main selector if it exists.
 
 `@media` and other nested [*at-rules*](https://developer.mozilla.org/en-US/docs/Web/CSS/At-rule) should be added to the end of the document, preceded by an extra blank line.
 
@@ -38,11 +38,11 @@ See [*landing-page/primary.css @1ca2f671*](https://github.com/codidact/landing-p
  * Do not write more than one statement per line.
 
 ### 5. Line breaks
-Rules should be separated by a blank line, except for the two special cases provided in item [**#3**](#Order-of-selectors) - namely, an extra space is expected between universal selectors and other selectors, as well as before nested _at-rules_. As such, these rule groups should be separated by *two* spaces.
+Rules should be separated by a blank line, except for the two special cases provided in item [**#3**](#Order-of-selectors) - namely, extra space is expected between universal selectors and other selectors, as well as before nested _at-rules_. As such, these rule groups should be separated by *two* spaces.
 
-All properties are written on their own line and end with a semicolon. The closing bracket must appear in its own line.
+All properties are written on their line and end with a semicolon. The closing bracket must appear in its line.
 
-When multiple selectors are part of the same rule, each selector must appear in a separate line, and must be followed by a comma, except for the last selector which shall contain the opening bracket (`{`) for the CSS rule as usual.
+When multiple selectors are part of the same rule, each selector must appear in a separate line and must be followed by a comma, except for the last selector which shall contain the opening bracket (`{`) for the CSS rule as usual.
 
 ```css
 .red, 
@@ -83,7 +83,7 @@ font-family: "Open Sans", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
 ```
 
 ### 8. Line length
-Please limit line length to 120 characters or less.  
+Please limit the line length to 120 characters or less.  
 Note: this rule is not enforced for arguments to `url()` and other possible corner cases where developers have no control over the length of arguments.
 
 ### 9. Color codes
