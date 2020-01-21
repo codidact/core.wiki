@@ -80,3 +80,14 @@ class ModalDialog {
     }
 }
 ```
+
+### 10. Conditional assignment
+When assigning one of two possible values to a variable according to a condition, prefer the ternary operator (`?:`):
+
+```
+this.dataset = Object.keys(data).length > 0
+               ? data
+               : {};
+```
+
+When assigning to multiple variables according to the same condition, do *not* use a ternary expression. The `if / else` block should be used instead (remember: [don't repeat yourself](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)).
