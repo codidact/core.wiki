@@ -91,7 +91,7 @@ Note the use of parentheses around the conditional expression - it makes it more
 
 The use of spaces within the outer parentheses whenever there are nested parentheses (`(data)`, in the example above) is ***optional***.
 
-For very long or deeply indented expressions that exceed the 120-char line length limit ([item 8](#8-line-length)), the following line-break an indenting style shall be used:
+For very long or deeply indented expressions that exceed the 120-char line length limit ([item 8](#8-line-length)), the following line-break and indenting style shall be used:
 
 ```
 this.dataset = ( Object.keys(data).length > 0 && data.includes("email") )
