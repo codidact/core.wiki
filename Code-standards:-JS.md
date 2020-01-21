@@ -85,9 +85,11 @@ class ModalDialog {
 When assigning one of two possible values to a variable according to a condition, prefer the ternary operator (`?:`):
 
 ```
-this.dataset = Object.keys(data).length > 0
+this.dataset = ( Object.keys(data).length > 0 )
                ? data
                : {};
 ```
+Note the use of parentheses around the conditional expression - it makes more obvious at first glance that this is a conditional statement. **This is a requirement.**  
+The use of spaces within the outer parentheses whenever there are nested parentheses (`(data)`, in the example above) is ***optional***.
 
 When assigning to multiple variables according to the same condition, do *not* use a ternary expression. The `if / else` block should be used instead (remember: [don't repeat yourself](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)).
