@@ -29,6 +29,7 @@ Name files in `lisp-case`, using a `.js` extension: `mod-dashboard.js`.
  * Use a space between key and value when declaring object literals, and between each pair: `const data = {a: 1, b: 2};`
  * Use a space between control flow keywords and the opening parenthesis; as well as between the closing parenthesis and the opening brace: `if (x === 1) {`.
  * Do not use a space between function definitions or function calls and the opening parenthesis: `function getUsersByGroup(groupId)`; `let users = getUsersByGroup(1)`.
+ * Do not use spaces inside parentheses: `(x === 1)`, _not_ `( x === 1 )`
  * Do not write more than one statement per line.
 
 ### 6. Required optional elements
