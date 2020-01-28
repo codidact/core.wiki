@@ -12,7 +12,7 @@ Examples: `_question-list.scss`, `_icon-toggle.scss`.
 
 Primary files must not be included in other primary or secondary files.
 
-Variables are SCSS variables (evaluated at compile time) unless they are community-specific (such as primary color). These are CSS variables (`--name`, `var(--name)`) and evaluated at run time.
+Variables are SCSS variables (evaluated at compile time), unless they are community-specific (such as primary color). These are CSS variables (`--name`, `var(--name)`) and evaluated at run time.
 
 CSS must be minified after compilation. (TODO: *node-sass has the `--output-style compressed` option, right?)
 
@@ -38,9 +38,9 @@ See [*landing-page/primary.css @1ca2f671*](https://github.com/codidact/landing-p
  * Do not write more than one statement per line.
 
 ### 5. Line breaks
-Rules should be separated by a blank line, except for the two special cases provided in item [**#3**](#Order-of-selectors) - namely, extra space is expected between universal selectors and other selectors, as well as before nested _at-rules_. As such, these rule groups should be separated by *two* spaces.
+Rules should be separated by a blank line, except for the two special cases provided in item [**#3**](#Order-of-selectors) - namely, an extra blank line is expected between universal selectors and other selectors, as well as before nested _at-rules_. As such, these rule groups should be separated by *two* spaces.
 
-All properties are written on their line and end with a semicolon. The closing bracket must appear in its line.
+All properties are written on their own line and end with a semicolon. The closing bracket must appear in its own line.
 
 When multiple selectors are part of the same rule, each selector must appear in a separate line and must be followed by a comma, except for the last selector which shall contain the opening bracket (`{`) for the CSS rule as usual.
 
@@ -83,7 +83,7 @@ font-family: "Open Sans", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
 ```
 
 ### 8. Line length
-Please limit the line length to 120 characters or less.  
+Please limit line length to 120 characters or less.  
 Note: this rule is not enforced for arguments to `url()` and other possible corner cases where developers have no control over the length of arguments.
 
 ### 9. Color codes
