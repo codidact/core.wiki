@@ -17,8 +17,7 @@ Fixed scope bugs.
 ```
 
 ## Commit description format
-f
-In most cases - except for the most trivial changes, a commit description (or "_body_") is necessary to include additional context (such as _how_ and _why_ a certain change - or set thereof - was implemented). Be descriptive and provide as much information as required, while also striving to minimize excessive verbosity.
+In most cases - except for the most trivial changes, a commit description (or "_body_") is needed in order to provide additional context (such as _how_ and _why_ a certain change - or set thereof - was implemented). Be descriptive and provide as much information as required, while also striving to minimize excessive verbosity.
 
 Commit descriptions can have any arbitrary number of lines, within reason - use your best judgment. Does your description refer only to things that are relevant to the changes being made?
 
