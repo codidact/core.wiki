@@ -11,7 +11,7 @@ Our standards include
 - [Javascript coding standards](https://github.com/codidact/core/wiki/Code-standards:-JS)
 - [HTML standards](https://github.com/codidact/core/wiki/Code-standards:-HTML)
 - [Commiting guidelines](https://github.com/codidact/core/wiki/Committing-guidelines)
-- For C#, we'll be abiding by the standards [Microsoft has specified](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)/
+- For C#, we'll be abiding by the standards [Microsoft has specified](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 
 Don't forget to read our [Code of conduct](https://github.com/codidact/core/wiki/Codidact-Code-of-Conduct)
 
